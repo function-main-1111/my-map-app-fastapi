@@ -5,3 +5,4 @@ numpy
 requests
 sentence-transformers
 googlemaps
+rapidfuzz
